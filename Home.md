@@ -1,7 +1,8 @@
 ## Welcome to Steve's myrepo wiki!
 
-***** Bolded list item 1
+* List item 1
+* List item 2
 
-`text`
+Some `text`
 
 
